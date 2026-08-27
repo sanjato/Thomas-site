@@ -1,0 +1,336 @@
+/**** GENERALE ****/
+
+body{
+    font-family: "Heebo", sans-serif;
+    margin: 0;
+    color: #21243D;
+}
+
+/**** NAVIGATION ****/
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    padding-left: 20px;
+    padding-right: 20px;
+    box-sizing: border-box;
+    margin: 15px auto 0 auto;
+}
+
+#nav-links{
+    display: flex;
+    gap: 65px;
+}
+
+.nav-link {
+    color: #000000;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 20px;
+}
+
+#menu-button{
+    display: none;
+}
+
+/**** HEADER ****/
+
+header {
+    display: flex;
+    max-width: 1200px;
+    padding-left: 20px;
+    padding-right: 20px;
+    box-sizing: border-box;
+    justify-content: space-between;
+    margin: 150px auto 90px auto;
+}
+
+#header-content {
+    width: 630px;
+}
+
+
+h1 {
+    font-weight: 700;
+    font-size: 44px;
+    margin-bottom: 0;
+}
+
+a#button-cv {
+    background-color: #FF6464;
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 20px;
+    padding: 5px 15px;
+}
+
+#subtitle {
+    font-size: 16px;
+    font-weight: 400;
+    margin: 35px 0 35px 0;
+}
+
+
+/**** BLOG ****/
+
+#blog {
+    background-color: #EDF7FA;
+    padding-bottom: 40px;
+}
+
+#blog-content {
+    max-width: 1200px;
+    padding-left: 20px;
+    padding-right: 20px;
+    box-sizing: border-box;
+    margin: auto;
+}
+
+h2{
+    font-size: 22px;
+    font-weight: 400;
+    padding-top: 20px;
+}
+
+#articles{
+    display: flex;
+    justify-content: space-between;
+}
+
+.article-titre{
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.article-blog{
+    background-color: white;
+    border-radius: 4px;
+    width: 543px;
+    max-width: 48%;
+    padding: 10px 20px;
+    box-sizing: border-box;
+    
+}
+
+.article-titre{
+    font-size: 26px;
+    font-weight: 700;
+    max-width: 400px;
+}
+
+.date-categorie{
+    font-size: 18px;
+    font-weight: 400;
+    display: flex;
+    gap: 30px;
+}
+
+.article-description{
+    font-size: 16px;
+    font-weight: 400;
+    padding-bottom: 20px;
+}
+
+/**** PORTFOLIO ****/
+
+#projets{
+    max-width: 1200px;
+    padding-left: 20px;
+    padding-right: 20px;
+    box-sizing: border-box;
+    margin: auto;
+}
+
+.projet{
+    display: flex;
+    gap: 50px;
+    margin-bottom: 40px;
+}
+
+.projet-title{
+    font-size: 30px;
+    font-weight: 700;
+    margin: 0 0 15px 0;
+}
+
+.date-type{
+    display: flex;
+    gap: 30px;
+}
+
+.projet-date{
+    background-color: #21243D;
+    border-radius: 16px;
+    width: 62px;
+    height: 25px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 900;
+    color: white;
+}
+
+.projet-type{
+    font-size: 20px;
+    font-weight: 400;
+    color: #8695A4;
+}
+
+.article-description{
+    font-size: 16px;
+    font-weight: 400;
+}
+
+/**** CONTACT ****/
+
+#contact{
+    max-width: 1200px;
+    padding-left: 20px;
+    padding-right: 20px;
+    box-sizing: border-box;
+    margin: auto;
+}
+
+#contacte-content{
+    display: flex;
+    gap: 40px;
+}
+
+#coordonnees{
+    flex: 1;
+}
+
+#contact-title{
+    font-size: 36px;
+    font-weight: 800;
+}
+
+#contact-intro{
+    font-size: 20px;
+    font-weight: 400;
+}
+
+#contact-email{
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.social-link{
+    font-size: 16px;
+    font-weight: 400;
+    color: #000000;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 10px;
+}
+
+label{
+    font-size: 14px;
+    font-weight: 400;
+}
+
+input, select, textarea{
+    background-color: #F7F7F7;
+    border:none;
+    height: 46px;
+    
+}
+
+textarea#message{
+    height: 165px;
+}
+
+button{
+    color: white;
+    background-color: #000000;
+    font-size: 20px;
+    border:none;
+    height: 56px;
+}
+
+/**** FOOTER ****/
+
+footer{
+    padding-top: 100px;
+    padding-bottom: 20px;
+    text-align: center
+    
+}
+
+#icon-socials{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+#Copyright{
+    font-size: 14px;
+    font-weight: 400;
+    color: #21243D;
+}
+
+
+@media (max-width: 700px) {
+
+    .nav-link{
+        display: none;
+    }
+
+    #menu-button{
+        display: block;
+    }
+
+    header {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    #header-content{
+        max-width: 100%;
+    }
+
+    h2{
+        text-align: center;
+    }
+
+
+    #articles{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+
+    .article-blog {
+        max-width: none;
+        width: 100%;
+    }
+
+    .date-categorie{
+        gap: 15px;
+    }
+
+    .projet{
+        flex-direction: column;
+    }
+
+    .projet-image {
+        width: 100%
+
+    }
+
+    #coordonnees {
+        display: none;
+    }
+}
+  
+    
+
+
+
+
